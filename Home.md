@@ -12,6 +12,6 @@
 * Vuetify 
 
 ## Tasks to be done till 24.10.2020
+* Add registration API 
+* Add login API
 * Add Authentication and Authorization with JWT
-* Create a basic login page and register page
-
