@@ -15,3 +15,9 @@
 * Add registration API 
 * Add login API
 * Add Authentication and Authorization with JWT
+
+
+## Tasks to be done till 27.10.2020
+* Add homepage in frontend
+* Add login in frontend
+* Add Signup in frontend
